@@ -1,0 +1,16 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyd
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Environment variables file (CRITICAL!)
+.env 
+
+# Folders created during Streamlit/Dependency use
+venv/
+.streamlit/
+chroma_db_data/
